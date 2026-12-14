@@ -1,0 +1,6 @@
+{
+  "name": "GTA Rajasthan",
+  "description": "Open-world 3D action sandbox set across Jaipur's Pink City, Mehrangarh Fort, and the Thar Desert.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
